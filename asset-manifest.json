@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/the-mystic-emoji/static/css/main.74f9d7c5.css",
-    "main.js": "/the-mystic-emoji/static/js/main.19b2157d.js",
+    "main.css": "/the-mystic-emoji/static/css/main.29db33f7.css",
+    "main.js": "/the-mystic-emoji/static/js/main.7291dd4a.js",
     "static/js/453.405c33ef.chunk.js": "/the-mystic-emoji/static/js/453.405c33ef.chunk.js",
     "index.html": "/the-mystic-emoji/index.html",
-    "main.74f9d7c5.css.map": "/the-mystic-emoji/static/css/main.74f9d7c5.css.map",
-    "main.19b2157d.js.map": "/the-mystic-emoji/static/js/main.19b2157d.js.map",
+    "main.29db33f7.css.map": "/the-mystic-emoji/static/css/main.29db33f7.css.map",
+    "main.7291dd4a.js.map": "/the-mystic-emoji/static/js/main.7291dd4a.js.map",
     "453.405c33ef.chunk.js.map": "/the-mystic-emoji/static/js/453.405c33ef.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.74f9d7c5.css",
-    "static/js/main.19b2157d.js"
+    "static/css/main.29db33f7.css",
+    "static/js/main.7291dd4a.js"
   ]
 }
